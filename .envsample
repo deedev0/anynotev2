@@ -1,0 +1,17 @@
+# Server
+PORT=3000
+
+# Database Setup
+DB_NAME=db_name
+DB_USERNAME=db_username
+DB_PASSWORD=db_passowrd
+DB_HOST=localhost
+DB_DIALECT=postgres
+
+
+#JWT
+ACCESS_TOKEN_SECRET=yoursecret
+ACCESS_TOKEN_EXPIRES="1h"
+
+REFRESH_TOKEN_SECRET=yoursecret
+REFRESH_TOKEN_EXPIRES="7d"
