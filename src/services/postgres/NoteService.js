@@ -7,7 +7,7 @@ const AuthenticationError = require('../../exceptions/AuthenticationError');
 const { where } = require('sequelize');
 
 class NoteService {
-  async createNote({ title, content, tags, isPinned, isArcived, owner }) {
+  async createNote({ title, content, tags, isPinned, isArchived, owner }) {
     const id = `note-${nanoid(16)}`;
 
     const note = await db.Note.create({
@@ -16,7 +16,7 @@ class NoteService {
       content,
       tags,
       isPinned,
-      isArcived,
+      isArchived,
       owner,
     });
 
